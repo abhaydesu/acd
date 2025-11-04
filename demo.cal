@@ -1,0 +1,6 @@
+a = 10;
+b = 20;
+c = a / 0;
+print c;
+print a + 5;
+
